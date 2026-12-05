@@ -52,3 +52,9 @@ Thumbs.db
 ## sí deben trackearse con DVC
 !data/raw/*.age
 !data/processed/*.age
+## Datos sin cifrar y salidas
+data/raw/Inventarios/
+data/processed/alertas/
+
+## Dashboard (trae los datos adentro)
+*.pbix
